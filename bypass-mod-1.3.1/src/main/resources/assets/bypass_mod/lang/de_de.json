@@ -1,0 +1,8 @@
+{
+  "key.bypass_mod.player": "Toggle Player Bypass",
+  "key.bypass_mod.air": "Toggle Air Bypass",
+  "key.bypass_mod.freecam": "Toggle Freecam",
+  "key.bypass_mod.swing": "Toggle Slow Swing",
+  "key.bypass_mod.clear": "Clear Bypass marks",
+  "key.category.bypass_mod.main": "Bypass Mod"
+}

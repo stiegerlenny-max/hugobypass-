@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bypass_mod",
+  "version": "${version}",
+  "name": "Bypass Mod",
+  "description": "Markiert Chunks, in denen Basen sein koennen: Player Bypass (Chunk eines Spielers) und Air Bypass (Chunks mit Hohlraeumen in der Tiefe) als rote Saeule bis Deepslate.",
+  "authors": ["Gioh"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "mixins": ["bypass_mod.mixins.json"],
+  "entrypoints": {
+    "client": ["de.bypass.BypassMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
